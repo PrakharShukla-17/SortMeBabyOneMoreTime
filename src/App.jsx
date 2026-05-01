@@ -197,7 +197,7 @@ export default function App() {
 
         {/* header */}
         <div>
-          <h1 className="text-lg font-medium text-neutral-200 mt-5">Sorting Visualizer</h1>
+          <h1 className="text-lg font-medium text-neutral-200 mt-5">Sort me baby one more time</h1>
           <p className="text-xs text-neutral-600 mt-2">pick an algorithm, enter your numbers, watch it go and sort or unosrt itself..whatever</p>
         </div>
 
