@@ -14,7 +14,7 @@ import ArrayInput  from './components/ArrayInput';
 import Controls    from './components/Controls';
 import Visualizer  from './components/Visualizer';
 import StatsPanel  from './components/StatsPanel';
-import Footer from './components/footer';
+import Footer from './components/Footer';
 
 const API = 'http://localhost:3001/api';
 
