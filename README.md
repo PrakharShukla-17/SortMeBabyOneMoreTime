@@ -1,16 +1,78 @@
-# React + Vite
+# Sorting Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> pick an algorithm, enter your numbers, watch it go and sort or unsort itself..whatever
 
-Currently, two official plugins are available:
+Built with React + JS as a side project. Started as a way to brush up on sorting logic. Ended up adding an unsort button. Classic.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Algorithms
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Algorithm | Time Complexity | Space Complexity |
+|---|---|---|
+| Bubble Sort | O(n²) | O(1) |
+| Selection Sort | O(n²) | O(1) |
+| Insertion Sort | O(n²) | O(1) |
+| Merge Sort | O(n log n) | O(n) |
+| Quicksort | O(n log n) | O(log n) |
+| Heap Sort | O(n log n) | O(1) |
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- **6 sorting algorithms** visualized step by step
+- **Live stats** — comparisons, swaps/writes, and time elapsed tracked in real time
+- **Speed control** — slow it down, speed it up, watch chaos unfold
+- **Unsort button** — because why not. undoes everything. classic schmosby move.
+
+---
+
+## Getting Started
+
+```bash
+# clone the repo
+git clone https://github.com/yourusername/sorting-visualizer.git
+cd sorting-visualizer
+
+# install dependencies
+npm install
+
+# run locally
+npm run dev
+```
+
+Then open [http://localhost:5173](http://localhost:5173) and start sorting things that didn't need sorting.
+
+---
+
+## How to Use
+
+1. Pick an algorithm from the top bar
+2. Enter comma-separated numbers — e.g. `5, 3, 8, 1, 9, 2, 7`
+3. Adjust speed with the slider
+4. Hit **sort** and watch it go
+5. Hit **unsort** if you're feeling chaotic
+
+---
+
+## Stack
+
+- **React** — UI
+- **JavaScript** — algorithm logic
+- **CSS** — dark theme, minimal, monospaced
+
+---
+
+## Learn More
+
+- [Bubble Sort — GFG](https://www.geeksforgeeks.org/bubble-sort/)
+- [Selection Sort — GFG](https://www.geeksforgeeks.org/selection-sort/)
+- [Insertion Sort — GFG](https://www.geeksforgeeks.org/insertion-sort/)
+- [Merge Sort — GFG](https://www.geeksforgeeks.org/merge-sort/)
+- [Quicksort — GFG](https://www.geeksforgeeks.org/quick-sort/)
+- [Heap Sort — GFG](https://www.geeksforgeeks.org/heap-sort/)
+
+---
+
+*c'mon, you can do better than that.*
