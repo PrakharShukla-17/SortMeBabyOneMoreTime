@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+.bar-default  { background-color: #404040; }
+.bar-compare  { background-color: #3b82f6; }
+.bar-swap     { background-color: #f97316; }
+.bar-sorted   { background-color: #22c55e; }
+.bar-pivot    { background-color: #eab308; }
+
+
+root{
+    margin:0;
+    padding:0;
+    box-sizing:border-box
+}
